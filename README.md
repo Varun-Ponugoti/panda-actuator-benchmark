@@ -5,7 +5,7 @@ A MuJoCo simulation framework for studying the **actuator load and joint behavio
 The robot picks up a randomly placed, randomly coloured cube and places it on the pad of the matching colour. While it does this, every joint's command, position, velocity, torque, power and gripper state is recorded at each simulation step. The recordings are then turned into per-joint metrics and plots that show how hard each actuator works, how well it tracks its command, and how close it gets to its torque and velocity limits.
 
 <p align="center">
-  <img src="franka_emika_panda/panda.jpeg" width="300" alt="Franka Emika Panda with its seven joints labelled">
+  <img src="franka_emika_panda/panda_pick_place.gif" width="500" alt="Panda picking up a cube and placing it on the matching pad">
 </p>
 
 ## Features

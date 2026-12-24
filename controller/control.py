@@ -7,7 +7,8 @@ import mujoco.viewer
 
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-SCENE_PATH = "/home/varun/Documents/projects/panda_actuator/franka_emika_panda/scene.xml"
+SCENE_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                          "franka_emika_panda", "scene.xml")
 ARM = 7
 GRIP_OPEN = 255.0
 GRIP_CLOSED = 0.0
